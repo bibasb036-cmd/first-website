@@ -1,5 +1,5 @@
 // Change the text below to your own name
-document.getElementById('name').textContent = 'Your Name';
+document.getElementById('name').textContent = 'bhusel';
 
 // Show the current year automatically in the footer
 document.getElementById('year').textContent = new Date().getFullYear();
